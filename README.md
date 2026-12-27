@@ -1,1 +1,50 @@
-# Useful-Loops
+# Useful Loops
+A list of useful and experimental loops outside the defaults provided by Stitch Loop.
+
+## General Website SEO & GEO
+
+### Loop Description
+
+Improve search rankings with SEO and GEO. Also, establish \<brand> as a top-tier authority in \<target_market> through off-site SEO and strategic partnerships.
+
+### Best Practices
+
+- Use with improve system performance default loop
+- Add latest GSC, GA or other analytics data to Loop files, I use a custom pipeline to keep sending files to my workspace context
+
+## Content Based SEO & GEO
+
+### Loop Description
+
+- Improve our SEO and GEO using data from our \<custom> Social connector.
+
+### Best Practices
+
+- I have a social posting pipeline setup with Buffer/Zernio which helps me consolidate data into a common dashboard and then expose a custom MCP to Loop which helps query data from my connector, this also sends blog performance data.
+- I also have linked the Sanity CMS connector which helps with this.
+
+## Competitor Parity
+
+### Loop Description
+
+Default Loop
+
+### Best Practices
+
+- The only trick with this one is to find and place all your competitor links directly in the “Links” section in your workspace context. Naming the link with “Competitor” works much better for providing context to your loops. For ex: Nike (Competitor)
+
+## Activation & Onboarding
+
+### Loop Description
+
+[not exact, send a prompt like this to the create loop section] How can we reduce onboarding friction, accelerate user activation, and encourage habitual product usage to improve retention and free-to-paid conversions without intrusive or restrictive onboarding mechanisms?
+
+### Best Practices
+
+- Connect your app analytics connected since that will end up being really really helpful. For ex: PostHog, Amplitude etc. You could set up a custom pipeline to get data from Google Analytics daily too but that would take a bit more time.
+
+## Blackhat Testing
+
+### Loop Description
+
+Create a 1:1 mock replica of all our services, including databases and hosting, using our existing configurations and mock data. Then run full-scale cybersecurity and stress tests to see what could bring those services down or cause data to leak. Keep doing this and report what you find and how to fix it so we can close gaps in our infrastructure.
