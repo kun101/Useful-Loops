@@ -9,6 +9,7 @@ A list of useful and experimental loops outside the defaults provided by Stitch 
 - [Activation & Onboarding](#activation--onboarding)
 - [Blackhat Testing](#blackhat-testing)
 - [Customer Feedback](#customer-feedback)
+- [AI Cost Optimization](#ai-cost-optimization)
 
 ## General Website SEO & GEO
 
@@ -66,4 +67,16 @@ Continuously analyze call recording transcripts and uploaded workspace context f
 ### Best Practices
 To get the most out of such feedback, make use of the Stitch CLI or SDK, and ask your agents to build custom pipelines to send written user feedback to your workspace. For example, I have a drive folder setup with customer feedback transcripts, which are uploaded to my workspace context as files every hour using Google Apps Script. Loop will start picking up your user requirements very well and send you suggestions accordingly.
 
+## AI Cost Optimization
 
+### Loop Description
+I want you to deeply analyze AI costs across all pricing plans for this product and figure out where we could lose money and under what conditions. Use any cost analysis, billing data, or configuration I provide as a starting point. Independently verify provider pricing, how usage is billed, which models the product actually uses, and what each plan includes. Use the product’s billing currency and relevant provider regions, and clearly label any assumptions.
+
+Fully understand how each AI feature is used. Depending on the product, this could include speech-to-text, text-to-action, AI form filling, document extraction, or other workflows. Find where we can cut costs through smaller models, alternative providers, or changes to how we route and process requests. Preserve the features users rely on. If a slight drop in quality could unlock substantial savings, quantify the trade-off and explain where it would be acceptable.
+
+Show current and proposed monthly AI costs per customer for every plan under light, typical, and heavy usage. Estimate how each change would affect margins, when each paid plan starts losing money, and how different mixes of free and paid customers affect profitability at scale. Include the effects of usage limits, retries, fallback models, and other variable costs where relevant. Show AI-only costs separately from overall contribution margin wherever the data allows.
+
+Return a maximum of 6 insights. Prioritize the biggest risks and savings opportunities, quantify the expected impact, and explain what evidence supports each recommendation.
+
+### Best Practices
+For this, ask your agent to create a detailed cost sheet of where your product uses AI, how much does it cost you. Then export that to a file and attach that to your workspace context as a file. This will allow the above Loop to give you highly accurate cost cutting measures.
