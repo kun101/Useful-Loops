@@ -48,3 +48,13 @@ Default Loop
 ### Loop Description
 
 Create a 1:1 mock replica of all our services, including databases and hosting, using our existing configurations and mock data. Then run full-scale cybersecurity and stress tests to see what could bring those services down or cause data to leak. Keep doing this and report what you find and how to fix it so we can close gaps in our infrastructure.
+
+## Customer Feedback
+
+### Loop Description
+Continuously analyze call recording transcripts and uploaded workspace context files to uncover recurring pain points, onboarding friction, and workflow bottlenecks across our software. Scope covers extracting validated product signals around <desired_features> while excluding one-off support escalations or speculative changes unsubstantiated by recorded conversations. Grounding prioritization in direct feedback accelerates adoption, improves daily usage, and strengthens retention and plan upgrades across <target_user>.
+
+### Best Practices
+To get the most out of such feedback, make use of the Stitch CLI or SDK, and ask your agents to build custom pipelines to send written user feedback to your workspace. For example, I have a drive folder setup with customer feedback transcripts, which are uploaded to my workspace context as files every hour using Google Apps Script. Loop will start picking up your user requirements very well and send you suggestions accordingly.
+
+
