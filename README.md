@@ -1,5 +1,5 @@
 # Useful Loops
-A list of useful and experimental loops outside the defaults provided by Stitch Loop.
+A list of useful and experimental loops outside the defaults provided by Stitch Loop along with some tips to make the most out of Stitch Loop.
 
 ## Index
 
