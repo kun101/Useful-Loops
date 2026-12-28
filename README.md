@@ -1,6 +1,15 @@
 # Useful Loops
 A list of useful and experimental loops outside the defaults provided by Stitch Loop.
 
+## Index
+
+- [General Website SEO & GEO](#general-website-seo--geo)
+- [Content Based SEO & GEO](#content-based-seo--geo)
+- [Competitor Parity](#competitor-parity)
+- [Activation & Onboarding](#activation--onboarding)
+- [Blackhat Testing](#blackhat-testing)
+- [Customer Feedback](#customer-feedback)
+
 ## General Website SEO & GEO
 
 ### Loop Description
