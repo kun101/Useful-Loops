@@ -14,8 +14,7 @@ A list of useful and experimental loops outside the defaults provided by Stitch 
 ## General Website SEO & GEO
 
 ### Loop Description
-
-Improve search rankings with SEO and GEO. Also, establish \<brand> as a top-tier authority in \<target_market> through off-site SEO and strategic partnerships.
+> Improve search rankings with SEO and GEO. Also, establish \<brand> as a top-tier authority in \<target_market> through off-site SEO and strategic partnerships.
 
 ### Best Practices
 
@@ -25,8 +24,7 @@ Improve search rankings with SEO and GEO. Also, establish \<brand> as a top-tier
 ## Content Based SEO & GEO
 
 ### Loop Description
-
-- Improve our SEO and GEO using data from our \<custom> Social connector.
+> Improve our SEO and GEO using data from our \<custom> Social connector.
 
 ### Best Practices
 
@@ -36,8 +34,7 @@ Improve search rankings with SEO and GEO. Also, establish \<brand> as a top-tier
 ## Competitor Parity
 
 ### Loop Description
-
-Default Loop
+> Default Loop
 
 ### Best Practices
 
@@ -46,8 +43,7 @@ Default Loop
 ## Activation & Onboarding
 
 ### Loop Description
-
-[not exact, send a prompt like this to the create loop section] How can we reduce onboarding friction, accelerate user activation, and encourage habitual product usage to improve retention and free-to-paid conversions without intrusive or restrictive onboarding mechanisms?
+> [not exact, send a prompt like this to the create loop section] How can we reduce onboarding friction, accelerate user activation, and encourage habitual product usage to improve retention and free-to-paid conversions without intrusive or restrictive onboarding mechanisms?
 
 ### Best Practices
 
@@ -56,13 +52,12 @@ Default Loop
 ## Blackhat Testing
 
 ### Loop Description
-
-Create a 1:1 mock replica of all our services, including databases and hosting, using our existing configurations and mock data. Then run full-scale cybersecurity and stress tests to see what could bring those services down or cause data to leak. Keep doing this and report what you find and how to fix it so we can close gaps in our infrastructure.
+> Create a 1:1 mock replica of all our services, including databases and hosting, using our existing configurations and mock data. Then run full-scale cybersecurity and stress tests to see what could bring those services down or cause data to leak. Keep doing this and report what you find and how to fix it so we can close gaps in our infrastructure.
 
 ## Customer Feedback
 
 ### Loop Description
-Continuously analyze call recording transcripts and uploaded workspace context files to uncover recurring pain points, onboarding friction, and workflow bottlenecks across our software. Scope covers extracting validated product signals around <desired_features> while excluding one-off support escalations or speculative changes unsubstantiated by recorded conversations. Grounding prioritization in direct feedback accelerates adoption, improves daily usage, and strengthens retention and plan upgrades across <target_user>.
+> Continuously analyze call recording transcripts and uploaded workspace context files to uncover recurring pain points, onboarding friction, and workflow bottlenecks across our software. Scope covers extracting validated product signals around <desired_features> while excluding one-off support escalations or speculative changes unsubstantiated by recorded conversations. Grounding prioritization in direct feedback accelerates adoption, improves daily usage, and strengthens retention and plan upgrades across <target_user>.
 
 ### Best Practices
 To get the most out of such feedback, make use of the Stitch CLI or SDK, and ask your agents to build custom pipelines to send written user feedback to your workspace. For example, I have a drive folder setup with customer feedback transcripts, which are uploaded to my workspace context as files every hour using Google Apps Script. Loop will start picking up your user requirements very well and send you suggestions accordingly.
@@ -70,7 +65,7 @@ To get the most out of such feedback, make use of the Stitch CLI or SDK, and ask
 ## AI Cost Optimization
 
 ### Loop Description
-I want you to deeply analyze AI costs across all pricing plans for this product and figure out where we could lose money and under what conditions. Use any cost analysis, billing data, or configuration I provide as a starting point. Independently verify provider pricing, how usage is billed, which models the product actually uses, and what each plan includes. Use the product’s billing currency and relevant provider regions, and clearly label any assumptions.
+> I want you to deeply analyze AI costs across all pricing plans for this product and figure out where we could lose money and under what conditions. Use any cost analysis, billing data, or configuration I provide as a starting point. Independently verify provider pricing, how usage is billed, which models the product actually uses, and what each plan includes. Use the product’s billing currency and relevant provider regions, and clearly label any assumptions.
 
 Fully understand how each AI feature is used. Depending on the product, this could include speech-to-text, text-to-action, AI form filling, document extraction, or other workflows. Find where we can cut costs through smaller models, alternative providers, or changes to how we route and process requests. Preserve the features users rely on. If a slight drop in quality could unlock substantial savings, quantify the trade-off and explain where it would be acceptable.
 
