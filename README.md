@@ -54,7 +54,7 @@ Best Practices:
 > Continuously analyze call recording transcripts and uploaded workspace context files to uncover recurring pain points, onboarding friction, and workflow bottlenecks across our software. Scope covers extracting validated product signals around <desired_features> while excluding one-off support escalations or speculative changes unsubstantiated by recorded conversations. Grounding prioritization in direct feedback accelerates adoption, improves daily usage, and strengthens retention and plan upgrades across <target_user>.
 
 Best Practices:
-To get the most out of such feedback, make use of the Stitch CLI or SDK, and ask your agents to build custom pipelines to send written user feedback to your workspace. For example, I have a drive folder setup with customer feedback transcripts, which are uploaded to my workspace context as files every hour using Google Apps Script. Loop will start picking up your user requirements very well and send you suggestions accordingly.
+- To get the most out of such feedback, make use of the Stitch CLI or SDK, and ask your agents to build custom pipelines to send written user feedback to your workspace. For example, I have a drive folder setup with customer feedback transcripts, which are uploaded to my workspace context as files every hour using Google Apps Script. Loop will start picking up your user requirements very well and send you suggestions accordingly.
 
 ---
 
@@ -65,4 +65,4 @@ To get the most out of such feedback, make use of the Stitch CLI or SDK, and ask
 > Return a maximum of 6 insights. Prioritize the biggest risks and savings opportunities, quantify the expected impact, and explain what evidence supports each recommendation.
 
 Best Practices:
-For this, ask your agent to create a detailed cost sheet of where your product uses AI, how much does it cost you. Then export that to a file and attach that to your workspace context as a file. This will allow the above Loop to give you highly accurate cost cutting measures.
+- For this, ask your agent to create a detailed cost sheet of where your product uses AI, how much does it cost you. Then export that to a file and attach that to your workspace context as a file. This will allow the above Loop to give you highly accurate cost cutting measures.
