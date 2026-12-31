@@ -66,3 +66,12 @@ Best Practices:
 
 Best Practices:
 - For this, ask your agent to create a detailed cost sheet of where your product uses AI, how much does it cost you. Then export that to a file and attach that to your workspace context as a file. This will allow the above Loop to give you highly accurate cost cutting measures.
+
+---
+
+## Protect From Latest Vulnerabilities
+> Protect our website from the latest CVE vulnerabilities by referring to the context URLs in this workspace. Refer to the CVE Feeds and GitHub Security Advisory URLs and any other relevant URLs. Analyze our codebase if they are prone to any such vulnerabilities and help protect against them.
+
+Best Practices:
+- Add this as a URL in your workspace context's links section https://github.com/advisories
+- Stitch Loop will start surfacing vulnerabilities from pages like these in your suggestion evidence and give you grounded suggestions for fixing any vulnerability relevant to your product.
